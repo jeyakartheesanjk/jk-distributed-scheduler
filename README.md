@@ -58,3 +58,7 @@ pip install -r requirements-dev.txt
 docker compose exec postgres createdb -U scheduler jk_test
 TEST_DATABASE_URL="postgresql+psycopg://scheduler:local_dev_only@127.0.0.1:5432/jk_test" python -m pytest
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
